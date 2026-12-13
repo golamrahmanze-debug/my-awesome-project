@@ -1,0 +1,16 @@
+my-awesome-project/
+├── README.md              # What it is, install, usage, examples
+├── LICENSE                # Legal terms (MIT / Apache-2.0 / GPL-3.0)
+├── CONTRIBUTING.md        # How to contribute
+├── CODE_OF_CONDUCT.md     # Community standards
+├── SECURITY.md            # How to report vulnerabilities
+├── CHANGELOG.md           # Version history (Keep a Changelog format)
+├── .gitignore             # Ignore build artifacts, secrets, etc.
+├── .github/
+│   ├── ISSUE_TEMPLATE/
+│   │   ├── bug_report.md
+│   │   └── feature_request.md
+│   ├── PULL_REQUEST_TEMPLATE.md
+│   └── workflows/
+│       └── ci.yml         # Tests, lint, build on push/PR
+└── (your source code)
