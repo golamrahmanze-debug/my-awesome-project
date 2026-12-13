@@ -1,0 +1,2 @@
+gh repo create my-awesome-project --public --description "Short description" --license MIT --gitignore Node --clone
+cd my-awesome-project
